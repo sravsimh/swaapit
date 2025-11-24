@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swaapit | AI Product Photography</title>
+    <meta name="description"
+        content="Revolutionize your product photography with Swaapit. AI-powered studio quality photos for fashion, wellness, and furniture.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">swaapit</a>
+            <div class="nav-links">
+                <a href="#how-it-works">How it Works</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#benefits">Benefits</a>
+                <a href="#contact" class="btn-primary">Get Early Access</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">
+                <span class="reveal-text">Studio Quality.</span><br>
+                <span class="reveal-text gradient-text">Zero Logistics.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Transform your inventory into high-end editorial campaigns in minutes.
+                The AI product photographer for modern brands.
+            </p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn-primary large">Start Creating</a>
+                <a href="#portfolio" class="btn-secondary">View Gallery</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <!-- Image will be injected here via CSS or JS -->
+        </div>
+    </header>
+
+    <section id="how-it-works" class="section how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="overline">The Process</span>
+                <h2>From Inventory to Live <span class="serif-italic">in minutes</span></h2>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-marker"></div>
+                        <div class="step-content">
+                            <div class="step-number">01</div>
+                            <h3>Upload</h3>
+                            <p>Simply upload a basic photo of your product. No professional lighting required.</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-marker"></div>
+                        <div class="step-content">
+                            <div class="step-number">02</div>
+                            <h3>Configure</h3>
+                            <p>Select your vibe, model, setting, and lighting preferences from our curated styles.</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-marker"></div>
+                        <div class="step-content">
+                            <div class="step-number">03</div>
+                            <h3>Generate</h3>
+                            <p>Get studio-grade editorial shots ready for your website and social media.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="overline">Portfolio</span>
+                <h2>Curated for <span class="serif-italic">Every Vertical</span></h2>
+            </div>
+
+            <div class="portfolio-tabs">
+                <button class="tab-btn active" data-category="fashion">Fashion</button>
+                <button class="tab-btn" data-category="wellness">Wellness</button>
+                <button class="tab-btn" data-category="furniture">Furniture</button>
+            </div>
+
+            <div class="portfolio-grid" id="portfolio-grid">
+                <!-- Fashion Items -->
+                <div class="portfolio-item active" data-category="fashion">
+                    <div class="image-wrapper">
+                        <img src="fashion_sample.png" alt="Fashion editorial shot" loading="lazy">
+                        <div class="overlay">
+                            <span>Saree Collection</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wellness Items -->
+                <div class="portfolio-item" data-category="wellness" style="display: none;">
+                    <div class="image-wrapper">
+                        <img src="wellness_sample.png" alt="Wellness product shot" loading="lazy">
+                        <div class="overlay">
+                            <span>Luxury Skincare</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Furniture Items -->
+                <div class="portfolio-item" data-category="furniture" style="display: none;">
+                    <div class="image-wrapper">
+                        <img src="furniture_sample.png" alt="Furniture interior shot" loading="lazy">
+                        <div class="overlay">
+                            <span>Modern Living</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits" class="section benefits">
+        <div class="container">
+            <div class="benefits-grid">
+                <div class="benefit-content">
+                    <span class="overline">Why Swaapit</span>
+                    <h2>Cut Costs, <br>Not Quality.</h2>
+                    <ul class="benefit-list">
+                        <li>
+                            <span class="icon">⚡</span>
+                            <div>
+                                <strong>10x Faster</strong>
+                                <p>Skip the scheduling, shipping, and shooting days.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="icon">💰</span>
+                            <div>
+                                <strong>90% Cheaper</strong>
+                                <p>No models, photographers, or studio rental fees.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="icon">🎨</span>
+                            <div>
+                                <strong>Infinite Creativity</strong>
+                                <p>Test different backgrounds and styles instantly.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="benefit-visual">
+                    <div class="stat-card">
+                        <span class="stat-number">24h</span>
+                        <span class="stat-label">Turnaround</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">0</span>
+                        <span class="stat-label">Samples Shipped</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">swaapit</a>
+                    <p>The future of product photography.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Product</h4>
+                        <a href="#">Features</a>
+                        <a href="#">Pricing</a>
+                        <a href="#">Case Studies</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Swaapit Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
